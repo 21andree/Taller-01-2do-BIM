@@ -16,12 +16,6 @@ public class Revision extends Trabajo {
         super.limiteMaxPlazo = 7;
     }
 
-    // Sobrescribe el cálculo del costo del trabajo
-    @Override
-    public double calcularCostoTrabajo() {
-        return super.calcularCostoTrabajo() + 20;
-    }
-
     @Override
     public String toString() {
         return "Revision{" + super.toString() + '}';

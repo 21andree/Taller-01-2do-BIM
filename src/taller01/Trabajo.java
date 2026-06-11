@@ -35,9 +35,21 @@ public class Trabajo {
         return "Se aumentaron " + horas + " horas. Total de horas: " + this.numeroHoras;
     }
 
-    // Calcula el costo del trabajo en base a las horas trabajadas
+    // Reto 6: Calculador de Costos.
+    // Calcula el precio final usando CONDICIONALES segun el tipo de trabajo:
+    //   - Revision  -> costo base + Extra $20
+    //   - Reparacion -> costo base + (Material * factor)
     public double calcularCostoTrabajo() {
-        return this.numeroHoras * this.costoTrabajo;
+        double costoBase = this.numeroHoras * this.costoTrabajo;
+
+        if (this instanceof Revision) {
+            return costoBase + 20;
+        } else if (this instanceof ReparacionMecanica) {
+            return costoBase + (((ReparacionMecanica) this).getPrecioMaterial() * 1.1);
+        } else if (this instanceof ReparacionChapasPintura) {
+            return costoBase + (((ReparacionChapasPintura) this).getPrecioMaterial() * 1.3);
+        }
+        return costoBase;
     }
 
     // Cambia el estado del trabajo

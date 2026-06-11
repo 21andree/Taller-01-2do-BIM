@@ -20,10 +20,9 @@ public class ReparacionMecanica extends Trabajo {
         this.precioMaterial = 0;
     }
 
-    // Sobrescribe el cálculo del costo: costo del trabajo + precio del material
-    @Override
-    public double calcularCostoTrabajo() {
-        return super.calcularCostoTrabajo() + (this.precioMaterial * 1.1);
+    // Devuelve el precio del material (lo usa el calculador de costos del padre)
+    public double getPrecioMaterial() {
+        return this.precioMaterial;
     }
 
     // Aumenta el precio del material y devuelve un mensaje del cambio
