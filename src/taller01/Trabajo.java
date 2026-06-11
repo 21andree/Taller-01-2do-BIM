@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class Trabajo {
 
-    // Atributos protegidos (accesibles por las clases hijas)
+
     protected int id;
     protected int plazo;
     protected String descripcion;
@@ -15,7 +15,7 @@ public class Trabajo {
     protected int limiteMaxPlazo;
     Scanner sc = new Scanner(System.in);
 
-    // Constructor con parámetros
+
     public Trabajo(int id, int plazo, String descripcion, double numeroHoras) {
         this.id = id;
         this.plazo = plazo;
@@ -26,7 +26,7 @@ public class Trabajo {
         this.limiteMaxPlazo = limiteMaxPlazo;
     }
 
-    // Aumenta el número de horas del trabajo y devuelve un mensaje del cambio
+
     public String aumentarHoras(double horas) {
         if (!estado) {
             return "El trabajo esta finalizado, no se pueden cambiar las horas.";
@@ -36,9 +36,6 @@ public class Trabajo {
     }
 
     // Reto 6: Calculador de Costos.
-    // Calcula el precio final usando CONDICIONALES segun el tipo de trabajo:
-    //   - Revision  -> costo base + Extra $20
-    //   - Reparacion -> costo base + (Material * factor)
     public double calcularCostoTrabajo() {
         double costoBase = this.numeroHoras * this.costoTrabajo;
 

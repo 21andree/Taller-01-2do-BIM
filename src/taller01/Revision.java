@@ -9,7 +9,7 @@ package taller01;
  */
 public class Revision extends Trabajo {
 
-    // Constructor con parámetros (usa super para inicializar la clase padre)
+
     public Revision(int id, int plazo, String descripcion, String estado,
             double numeroHoras, double costoTrabajo) {
         super(id, plazo, descripcion, numeroHoras);

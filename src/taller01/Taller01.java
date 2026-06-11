@@ -27,7 +27,7 @@ public class Taller01 {
 
             switch (opc) {
                 case 1:
-                    System.out.println("Tipo: 1. Revision  2. Rep. Mecanica  3. Chapas y Pintura");
+                    System.out.println("Tipo: [1] Revision  [2] Rep. Mecanica  [3] Chapas y Pintura");
                     System.out.print("Tipo: ");
                     int tipo = tcl.nextInt();
                     System.out.print("Plazo (dias): ");

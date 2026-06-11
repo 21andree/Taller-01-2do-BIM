@@ -1,12 +1,6 @@
 
 package taller01;
 
-/**
- * Clase hija que representa una reparación mecánica.
- * Hereda de Trabajo.
- *
- * @author pablo
- */
 public class ReparacionMecanica extends Trabajo {
 
     // Atributo propio de la reparación mecánica
